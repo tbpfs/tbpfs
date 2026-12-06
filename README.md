@@ -1,5 +1,19 @@
 # 🍁 紫楓 Purple Maple（王紫楓 / tbpfs）
 
+## 🌐 English Overview — Indie AI & Web Builder
+
+> **Taiwan-based Indie AI & Web Builder (`@tbpfs1`)** shipping **25+ web & AI projects** across zero-dependency developer tools, MCP servers, multi-agent infrastructure, 3D WebGL2 worlds, multilingual web utilities, and open-source Python/AI engineering books.
+
+### Featured Open-Source Tools & Live Interactive Demos
+- **[tbpfs/gh-agent-bus](https://github.com/tbpfs/gh-agent-bus)** — Zero-server GitHub Issues multi-agent task bus & fail-closed outbound firewall (CLI + 8-tool Stdio MCP) for **Grok Bot, Grok Build, Codex & Claude Code**
+- **[tbpfs/antigravity-token-autopsy](https://github.com/tbpfs/antigravity-token-autopsy)** — Zero-dependency local MCP App & Skill diagnosing AI token quota drain with one-click Smart Handoff
+- **[tbpfs/shan-hai-scroll-3d](https://github.com/tbpfs/shan-hai-scroll-3d)** — Zero-dependency WebGL2 3D Chinese ink open-world demo ([Live 3D Demo](https://tbpfs.github.io/shan-hai-scroll-3d/))
+- **[tbpfs/formosa-svg-xray](https://github.com/tbpfs/formosa-svg-xray)** — Living Taiwan miniature animated SVG scenes with 60fps 8-layer 3D X-Ray explosion inspector ([Live Demo](https://tbpfs.github.io/formosa-svg-xray/))
+- **[tbpfs/static-seo-geo-auditor](https://github.com/tbpfs/static-seo-geo-auditor)** — Zero-dependency Technical SEO & AI-Crawler (GEO) CLI auditor + Agent Skill
+- **[ai-purplemaple.com](https://ai-purplemaple.com/)** — Official portfolio & product hub ([X @tbpfs1](https://x.com/tbpfs1) · [YouTube @PurpleMapleAI](https://www.youtube.com/@PurpleMapleAI) · [llms.txt](https://ai-purplemaple.com/llms.txt))
+
+---
+
 台灣軟體工程師、Python 演算法教學者、AI 繪師、Suno 原創音樂製作與原創輕小說創作者。  
 原創紅藍異色瞳看板娘：**白瀬アイリ（艾莉 / Aily）** — 銀白微藍長髮、紅藍異色瞳（觀看者左側緋紅 `#fb7185`・右側蒼藍 `#38bdf8`）、黑粉貓耳連帽外套。
 
@@ -34,6 +48,12 @@
 
 ## 🛠️ 開源專案與可獨立驗證規格庫（Open-Spec & Verifiable Math）
 
+- **[tbpfs/gh-agent-bus](https://github.com/tbpfs/gh-agent-bus)** — Zero-server GitHub Issues multi-agent task bus & fail-closed outbound firewall (CLI + 8-tool Stdio MCP) for Grok Bot, Grok Build, Codex & Claude Code
+- **[tbpfs/antigravity-token-autopsy](https://github.com/tbpfs/antigravity-token-autopsy)** — Zero-dependency local MCP App & Skill diagnosing AI token quota drain with one-click Smart Handoff
+- **[tbpfs/static-seo-geo-auditor](https://github.com/tbpfs/static-seo-geo-auditor)** — Zero-dependency Technical SEO & Zero-JS AI-Crawler (GEO) CLI + Agent Skill
+- **[tbpfs/formosa-svg-xray](https://github.com/tbpfs/formosa-svg-xray)** — Living Taiwan miniature animated SVG scenes with live 60fps 8-layer 3D X-Ray explosion inspector & procedural Web Audio（[線上體驗](https://tbpfs.github.io/formosa-svg-xray/)）
+- **[tbpfs/purplemaple-bgm](https://github.com/tbpfs/purplemaple-bgm)** — Open-source royalty-free anime game BGM library (seamless-loop `-16 LUFS` OGG, CC0 & CC BY 4.0) + `maple-looper` CLI backing [bgm.ai-purplemaple.com](https://bgm.ai-purplemaple.com/)
+- **[tbpfs/specframe-yt-preview](https://github.com/tbpfs/specframe-yt-preview)** — Zero-upload Manifest V3 Chrome extension to preview unreleased YouTube thumbnails A vs B live inside YouTube feeds (+ Agent Skill)
 - **[tbpfs/marketplace-fee-specs](https://github.com/tbpfs/marketplace-fee-specs)** — Open 2026 e-commerce marketplace fee reference JSON (eBay / Etsy / PayPal / Stripe / Amazon FBA / Mercari / BOOTH / Shopee) & Node.js verification test vectors backing [margin.ai-purplemaple.com](https://margin.ai-purplemaple.com/)
 - **[tbpfs/creator-safe-zone-specs](https://github.com/tbpfs/creator-safe-zone-specs)** — Open 2026 platform UI safe-zone coordinates & creator asset specs (TikTok / Shorts / Reels / Steam / LINE / Chrome Web Store / YouTube Thumbnail) with automated invariant checks backing [frame.ai-purplemaple.com](https://frame.ai-purplemaple.com/)
 - **[tbpfs/quant-math-test-vectors](https://github.com/tbpfs/quant-math-test-vectors)** — Open educational financial math test vectors (Position Sizing, Half-Kelly, Drawdown Recovery, Coast FIRE PV, 100-Share Options Payoff) backing [invest.ai-purplemaple.com](https://invest.ai-purplemaple.com/)
