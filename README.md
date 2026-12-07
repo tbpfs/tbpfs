@@ -6,6 +6,7 @@
 
 ### Featured Open-Source Tools & Live Interactive Demos
 - **[tbpfs/gh-agent-bus](https://github.com/tbpfs/gh-agent-bus)** — Zero-server GitHub Issues multi-agent task bus & fail-closed outbound firewall (CLI + 8-tool Stdio MCP) for **Grok Bot, Grok Build, Codex & Claude Code**
+- **[tbpfs/algo-complexity-guard](https://github.com/tbpfs/algo-complexity-guard)** — Zero-dependency Python AST algorithmic complexity linter (`ALG-001`..`ALG-007`), empirical Big-O benchmarker (`α` power-law fit, `3.5x–1,325x`) & 5-tool Stdio MCP server ([Canonical Guide](https://ai-purplemaple.com/learn/en/guides/ai-coding-algorithm-traps.html))
 - **[tbpfs/antigravity-token-autopsy](https://github.com/tbpfs/antigravity-token-autopsy)** — Zero-dependency local MCP App & Skill diagnosing AI token quota drain with one-click Smart Handoff
 - **[tbpfs/shan-hai-scroll-3d](https://github.com/tbpfs/shan-hai-scroll-3d)** — Zero-dependency WebGL2 3D Chinese ink open-world demo ([Live 3D Demo](https://tbpfs.github.io/shan-hai-scroll-3d/))
 - **[tbpfs/formosa-svg-xray](https://github.com/tbpfs/formosa-svg-xray)** — Living Taiwan miniature animated SVG scenes with 60fps 8-layer 3D X-Ray explosion inspector ([Live Demo](https://tbpfs.github.io/formosa-svg-xray/))
@@ -49,6 +50,7 @@
 ## 🛠️ 開源專案與可獨立驗證規格庫（Open-Spec & Verifiable Math）
 
 - **[tbpfs/gh-agent-bus](https://github.com/tbpfs/gh-agent-bus)** — Zero-server GitHub Issues multi-agent task bus & fail-closed outbound firewall (CLI + 8-tool Stdio MCP) for Grok Bot, Grok Build, Codex & Claude Code
+- **[tbpfs/algo-complexity-guard](https://github.com/tbpfs/algo-complexity-guard)** — Zero-dependency Python AST algorithmic complexity linter (`ALG-001`..`ALG-007`), empirical Big-O benchmarker & 5-tool Stdio MCP server（[演算法實戰指南](https://ai-purplemaple.com/learn/en/guides/ai-coding-algorithm-traps.html)）
 - **[tbpfs/antigravity-token-autopsy](https://github.com/tbpfs/antigravity-token-autopsy)** — Zero-dependency local MCP App & Skill diagnosing AI token quota drain with one-click Smart Handoff
 - **[tbpfs/static-seo-geo-auditor](https://github.com/tbpfs/static-seo-geo-auditor)** — Zero-dependency Technical SEO & Zero-JS AI-Crawler (GEO) CLI + Agent Skill
 - **[tbpfs/formosa-svg-xray](https://github.com/tbpfs/formosa-svg-xray)** — Living Taiwan miniature animated SVG scenes with live 60fps 8-layer 3D X-Ray explosion inspector & procedural Web Audio（[線上體驗](https://tbpfs.github.io/formosa-svg-xray/)）
